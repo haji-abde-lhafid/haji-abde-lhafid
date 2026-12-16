@@ -1,0 +1,135 @@
+{
+  "outputMarkdown": "HAJIABDELHAFID.md",
+  "username": "haji-abde-lhafid",
+  "headerName": "HAJI",
+  "fullName": "HAJI ABDELHAFID",
+  "role": "Full-Stack JS Developer | Founder & CEO @ Golden Innovation",
+  "location": "Tanger, Morocco",
+  "avatar": {
+    "path": "profile/avatar.jpg",
+    "crop": {
+      "left": 0.3,
+      "top": 0.05,
+      "size": 0.48
+    },
+    "backgroundThreshold": 0.78
+  },
+  "about": [
+    {
+      "message": "Leading Golden Innovation & shipping full-stack web apps",
+      "date": "today",
+      "ref": "HEAD -> main"
+    },
+    {
+      "message": "Building high-performance NestJS, Express & Laravel APIs",
+      "date": "this week"
+    },
+    {
+      "message": "Automating Linux servers, shell scripts & Cloudflare infra",
+      "date": "last month"
+    },
+    {
+      "message": "Started engineering with JS, TypeScript, PHP & Python",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "JavaScript", "icon": "siJavascript" },
+    { "name": "TypeScript", "icon": "siTypescript" },
+    { "name": "Node.js", "icon": "siNodedotjs" },
+    { "name": "PHP", "icon": "siPhp" },
+    { "name": "Python", "icon": "siPython" },
+    { "name": "Bash", "icon": "siGnubash" },
+    { "name": "NestJS", "icon": "siNestjs" },
+    { "name": "Express.js", "icon": "siExpress" },
+    { "name": "Laravel", "icon": "siLaravel" },
+    { "name": "React", "icon": "siReact" },
+    { "name": "MySQL", "icon": "siMysql" },
+    { "name": "PostgreSQL", "icon": "siPostgresql" },
+    { "name": "Docker", "icon": "siDocker" },
+    { "name": "Linux", "icon": "siLinux" },
+    { "name": "Cloudflare", "icon": "siCloudflare" },
+    { "name": "Git", "icon": "siGit" }
+  ],
+  "projects": [
+    {
+      "name": "squid_proxy",
+      "url": "https://github.com/haji-abde-lhafid/squid_proxy",
+      "description": "Shell toolkit to deploy, benchmark, and manage Squid, Dante, and MicroSocks proxies.",
+      "language": "Shell",
+      "languageColor": "#89E051",
+      "tags": ["bash", "proxy", "linux-infra"]
+    },
+    {
+      "name": "typescript-starter",
+      "url": "https://github.com/haji-abde-lhafid/typescript-starter",
+      "description": "NestJS TypeScript backend starter with Prisma ORM, Oxlint, and automated tests.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": ["nestjs", "prisma", "typescript"]
+    },
+    {
+      "name": "Link-Deck",
+      "url": "https://github.com/haji-abde-lhafid/Link-Deck",
+      "description": "Lightweight PHP link deck for organizing and sharing developer profiles and links.",
+      "language": "PHP",
+      "languageColor": "#4F5D95",
+      "tags": ["php", "web", "link-hub"]
+    },
+    {
+      "name": "buster-plugin",
+      "url": "https://github.com/haji-abde-lhafid/buster-plugin",
+      "description": "Public plugin project currently in initial setup on GitHub.",
+      "language": "In Setup",
+      "languageColor": "#6B82A3",
+      "tags": ["plugin", "wip"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "handle": "@haji-abde-lhafid",
+      "url": "https://github.com/haji-abde-lhafid",
+      "icon": "siGithub"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "in/hajiabdelhafid",
+      "url": "https://www.linkedin.com/in/hajiabdelhafid/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Website",
+      "handle": "goldeninnovation.ma",
+      "url": "https://goldeninnovation.ma",
+      "icon": "globe"
+    },
+    {
+      "label": "Email",
+      "handle": "hajiabdehafid0",
+      "url": "mailto:hajiabdehafid0@gmail.com",
+      "icon": "mail"
+    }
+  ],
+  "palette": {
+    "light": {
+      "card": "#F0F6FC",
+      "border": "#CBDCEF",
+      "text": "#0B1526",
+      "secondary": "#516582",
+      "accent": "#1D6FF2",
+      "squares": ["#E1ECF7", "#B8D4F8", "#6CA6F7", "#1D6FF2", "#0D3F9E"],
+      "portrait": ["#E1ECF7", "#C4DCF9", "#94BEF7", "#5E9AF5", "#2E78F2", "#1554C4", "#0A2E75"]
+    },
+    "dark": {
+      "card": "#0A101B",
+      "border": "#1A273D",
+      "text": "#F0F6FC",
+      "secondary": "#8AA0BE",
+      "accent": "#267BFF",
+      "squares": ["#131E31", "#143261", "#1850A3", "#267BFF", "#66A6FF"],
+      "portrait": ["#131E31", "#162F59", "#1A488C", "#1F64C7", "#2E82FF", "#62A4FF", "#A8CEFF"]
+    }
+  }
+}
+
